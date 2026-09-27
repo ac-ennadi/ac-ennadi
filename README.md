@@ -58,6 +58,7 @@
 |─◈ <a href="https://github.com/ac-ennadi/CPP-Module-08">CPP-Module-08</a>
 |─◈ <a href="https://github.com/ac-ennadi/CPP-Module-09">CPP-Module-09</a>
 |─◈ <a href="https://github.com/ac-ennadi/Java-Module-00">Java Module 00</a>
+|─◈ <a href="https://github.com/ac-ennadi/Java-Module-00">Python Module 00</a>
 │
 └───────────────────────────────▰▰▰
 	
