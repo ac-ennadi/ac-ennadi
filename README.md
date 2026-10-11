@@ -40,6 +40,7 @@
 ├─◈ <a href="https://github.com/ac-ennadi/Ft_setup">Ft_setup</a>
 ├─◈ <a href="https://github.com/ac-ennadi/ROWATCH">ROWATCH</a>
 ├─◈ <a href="https://github.com/ac-ennadi/New_Shell">New_Shell</a>
+├─◈ <a href="https://github.com/ac-ennadi/synccut_dimo">synccut_dimo</a>
 │
 └───────────────────────────────▰▰▰
 
