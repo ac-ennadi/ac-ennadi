@@ -1,7 +1,7 @@
 ---------------
 
 ## root:~$ acennadi
->  Software engineer student at [1337](https://1337.ma/en/) \
+>  Software engineer student
 >  “If you work hard and enjoy what you are doing and go after your dreams anything is possible.” - Emma McKeon 
 
 
